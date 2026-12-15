@@ -1,0 +1,25 @@
+# Shell, redirecciones de E/S y filtros
+
+- `0-hello_world`: imprime "Hello, World".
+- `1-confused_smiley`: muestra el emoticono "(Ôo)'.
+- `2-hellofile`: muestra /etc/passwd.
+- `3-twofiles`: muestra /etc/passwd y /etc/hosts.
+- `4-lastlines`: muestra las últimas 10 líneas de /etc/passwd.
+- `5-firstlines`: muestra las primeras 10 líneas de /etc/passwd.
+- `6-third_line`: muestra la tercera línea de iacta.
+- `7-file`: crea un archivo con un nombre especial que contiene "Best School".
+- `8-cwd_state`: guarda el resultado de ls -la en ls_cwd_content.
+- `9-duplicate_last_line`: duplica la última línea de iacta.
+- `10-no_more_js`: borra los archivos .js del directorio y subdirectorios.
+- `11-directories`: cuenta los directorios y subdirectorios.
+- `12-newest_files`: muestra los 10 archivos más recientes.
+- `13-unique`: imprime las palabras que aparecen una sola vez.
+- `14-findthatword`: muestra las líneas de /etc/passwd con "root".
+- `15-countthatword`: cuenta las líneas de /etc/passwd con "bin".
+- `16-whatsnext`: muestra las líneas con "root" y las 3 siguientes.
+- `17-hidethisword`: muestra las líneas de /etc/passwd sin "bin".
+- `18-letteronly`: muestra las líneas de sshd_config que empiezan con una letra.
+- `19-AZ`: reemplaza A por Z y c por e.
+- `20-hiago`: elimina las letras c y C.
+- `21-reverse`: invierte la entrada.
+- `22-users_and_homes`: muestra usuarios y sus directorios, ordenados.
